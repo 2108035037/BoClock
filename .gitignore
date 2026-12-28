@@ -1,0 +1,29 @@
+# Local builds, IDE settings and machine-specific files
+*.exe
+*.pdb
+*.log
+*.user
+*.suo
+/.vs/
+/.vscode/
+/bin/
+/obj/
+/dist/
+.env
+.env.*
+*.pfx
+*.key
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Test and preview output. The two embedded PNG files are required to build.
+/*.png
+!/Wechat.png
+!/Alipay.png
+/sweep.txt
+/break-check.txt
+/Alpha-frames.txt
+/Preview.mp4
+/SHA256SUMS.txt
+/*.zip
